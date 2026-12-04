@@ -65,5 +65,7 @@ DOMAIN-SUFFIX,s.tutu.pm
 DOMAIN-SUFFIX,hgeme.com
 DOMAIN-SUFFIX,immtele.com
 DOMAIN-SUFFIX,r18cg.top
+DOMAIN-SUFFIX,mermaid.js.org
+DOMAIN-SUFFIX,mermaid.ai
 DOMAIN-WILDCARD,reader.*.xyz
 DOMAIN-WILDCARD,img3.*.xyz
