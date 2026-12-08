@@ -8,4 +8,5 @@ DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,labs.jb.gg
 DOMAIN-SUFFIX,meshy.ai
+DOMAIN-SUFFIX,tripo3d.ai
 PROCESS-NAME,Gemini*
